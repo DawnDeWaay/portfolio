@@ -72,6 +72,7 @@ const BigText = ({ text }: { text: string }) => {
 			className="relative w-full z-40"
 			style={{ height: LARGE_HEADING_HEIGHT }}
 		>
+			
 			<motion.h1
 				className="pointer-events-none left-0 flex w-full z-40 text-nowrap leading-[1.1] overflow-x-hidden"
 				style={{ top: isLarge ? LARGE_Y : fixedPosition.y }}
