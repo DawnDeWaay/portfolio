@@ -71,7 +71,7 @@ const Header = () => {
 					onClick={() => scrollToSection("Main")}
 				>
 					<motion.h1
-						whileHover={{ color: "#796C98" }}
+						whileHover={{ color: "#641020" }}
 						className="cursor-pointer pointer-events-auto w-auto text-center z-40 inline-block text-[1.8rem] md:text-[2.2rem] redaction35"
 					>
 						&nbsp;&nbsp;Dawn DeWaay III&nbsp;
@@ -113,7 +113,7 @@ const Header = () => {
 							<SvgTwitter />
 						</motion.a>
 						<motion.a
-							href="https://www.instagram.com/dawndewaay/"
+							href="https://www.instagram.com/dwnd.upon/"
 							target="_blank"
 							rel="noopener"
 							className="hidden w-11 h-11 p-2 md:block"

@@ -16,11 +16,12 @@ const SvgLinkedIn = () => (
 		style={{ width: "100%", height: "100%" }}
 	>
 		<motion.path
-			d={backgroundPath}
+			d={`${backgroundPath} ${logoPath}`}
+			fillRule="evenodd"
+			clipRule="evenodd"
 			variants={{ idle: { fill: "#000000" }, hover: { fill: "#007EBB" } }}
 			transition={{ duration: 0.2 }}
 		/>
-		<path d={logoPath} fill="#FFF" />
 	</motion.svg>
 );
 

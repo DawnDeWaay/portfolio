@@ -3,8 +3,8 @@ import { motion } from "motion/react";
 const SvgOyster = ({ active = false }: { active?: boolean }) => (
 	<motion.svg
 		initial={{ fill: "black" }}
-		animate={{ fill: active ? "#796C98" : "black", scale: active ? 1.05 : 1 }}
-		whileHover={{ fill: "#796C98", scale: 1.05 }}
+		animate={{ fill: active ? "#641020" : "black", scale: active ? 1.05 : 1 }}
+		whileHover={{ fill: "#641020", scale: 1.05 }}
 		transition={{ duration: 0.3 }}
 		xmlns="http://www.w3.org/2000/svg"
 		data-name="Layer 2"

@@ -83,7 +83,7 @@ const BigText = ({ text }: { text: string }) => {
 					x: isLarge ? 0 : fixedPosition.x,
 				}}
 			>
-				<span className="redaction35 text-[#796C98]">&nbsp;~ </span>
+				<span className="redaction35 text-[#641020]">&nbsp;~ </span>
 				{text}
 			</motion.h1>
 		</div>

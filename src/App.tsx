@@ -126,7 +126,7 @@ export default function App() {
 					}}
 					style={{ x: posX, y: posY }}
 				>
-					<IconRosette stroke={1} size="70vh" color="#796C98" />
+					<IconRosette stroke={1} size="70vh" color="#641020" />
 				</motion.div>
 				<motion.h1
 					className="absolute bottom-0 left-0 text-[15vw] pl-[5%] mb-[5.5rem] md:mb-8 pointer-events-none"

@@ -11,8 +11,8 @@ const SvgEllipses = ({ active = false }: { active?: boolean }) => (
 			className="block h-full w-full"
 			variants={{
 				idle: { fill: "black", scale: 1, rotateX: 0 },
-				active: { fill: "#796C98", scale: 1.05, rotateX: 180 },
-				hover: { fill: "#796C98", scale: 1.05, rotateX: 180 },
+				active: { fill: "#641020", scale: 1.05, rotateX: 180 },
+				hover: { fill: "#641020", scale: 1.05, rotateX: 180 },
 			}}
 			transition={{ duration: 0.3 }}
 			xmlns="http://www.w3.org/2000/svg"

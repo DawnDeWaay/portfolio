@@ -5,11 +5,11 @@ const SvgFlower = ({ active = false }: { active?: boolean }) => {
 		<motion.svg
 			initial={{ fill: "black" }}
 			animate={{
-				fill: active ? "#796C98" : "black",
+				fill: active ? "#641020" : "black",
 				rotate: active ? 360 : 0,
 			}}
 			whileHover={{
-				fill: "#796C98",
+				fill: "#641020",
 				rotate: 360,
 				transition: {
 					fill: { duration: 0.3 },

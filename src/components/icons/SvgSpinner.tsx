@@ -4,11 +4,11 @@ const SvgSpinner = ({ active = false }: { active?: boolean }) => (
 	<motion.svg
 		initial={{ fill: "black" }}
 		animate={{
-			fill: active ? "#796C98" : "black",
+			fill: active ? "#641020" : "black",
 			scale: active ? 1.05 : 1,
 			rotate: active ? -90 : 0,
 		}}
-		whileHover={{ fill: "#796C98", scale: 1.05, rotate: -90 }}
+		whileHover={{ fill: "#641020", scale: 1.05, rotate: -90 }}
 		transition={{ duration: 0.3 }}
 		xmlns="http://www.w3.org/2000/svg"
 		data-name="Layer 2"
