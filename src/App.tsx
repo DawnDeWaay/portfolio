@@ -264,7 +264,7 @@ export default function App() {
 				<BigText text={"Work"} />
 				<motion.div className="content">
 					<div className="section">
-						<div className="w-full flex flex-row justify-between">
+						<div className="hidden md:flex w-full flex-row justify-between mb-2">
 							<MiniText text="4" miniText="Years of Development Experience" />
 							<MiniText text="4" miniText="Technical Courses Developed" />
 							<MiniText text="200%+" miniText="Client Base Expansion" />
