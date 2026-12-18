@@ -344,7 +344,7 @@ export default function App() {
 								ability to make calm, responsible decisions under pressure.
 							</h3>
 						</div>
-						<h2 className="mt-4 text-center">Personal Projects</h2>
+						<h2 className="mt-4 text-center">Projects</h2>
 						<div className="grid grid-cols-1 md:grid-cols-2 w-full mt-4">
 							<div className="flex flex-col">
 								<h2 className="sub-head">
