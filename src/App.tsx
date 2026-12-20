@@ -9,6 +9,9 @@ import Header from "./components/Header";
 import TechIcon from "./components/TechIcon";
 import ExampleImage from "./components/ExampleImage";
 import MiniText from "./components/MiniText";
+import { IconNorthStar } from "@tabler/icons-react";
+import { IconHeart } from "@tabler/icons-react";
+import { IconClef } from "@tabler/icons-react";
 
 type TextItem = {
 	char: string | null;
@@ -128,6 +131,15 @@ export default function App() {
 				>
 					<IconRosette stroke={1} size="70vh" color="#641020" />
 				</motion.div>
+				{/* <motion.div className="absolute top-24 right-40 rotate-16">
+					<IconNorthStar stroke={2} size="16vh" color="#641020" />
+				</motion.div>
+				<motion.div className="absolute top-60 left-20">
+					<IconHeart stroke={2} size="16vh" color="#641020" />
+				</motion.div>
+				<motion.div className="absolute top-16 left-32">
+					<IconClef stroke={2} size="16vh" color="#641020" />
+				</motion.div> */}
 				<motion.h1
 					className="absolute bottom-0 left-0 text-[15vw] pl-[5%] mb-[5.5rem] md:mb-8 pointer-events-none"
 					animate={{

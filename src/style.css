@@ -7,6 +7,10 @@
   width: 100vw;
 }
 
+:root {
+  --accent-color: #641020;
+}
+
 * {
   margin: 0;
   padding: 0;
