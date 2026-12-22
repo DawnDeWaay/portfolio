@@ -422,7 +422,7 @@ export default function App() {
 				</motion.div>
 			</div>
 			<Gallery />
-			<div className="flex justify-center text-center text-lg font-bold mt-48 mb-12">
+			<div className="flex justify-center text-center text-lg font-bold mt-48 mb-12 italic">
 				With Love ♥
 			</div>
 		</main>
