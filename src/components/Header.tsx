@@ -15,7 +15,13 @@ import SvgStairs from "./icons/SvgStairs";
 import SvgTwitter from "./icons/SvgTwitter";
 import WavyLine from "./WavyLine";
 
-const Header = () => {
+const Header = ({
+	bgColor,
+	accentColor,
+}: {
+	bgColor: string;
+	accentColor: string;
+}) => {
 	const [activeSection, setActiveSection] = useState<string | null>(null);
 
 	useEffect(() => {
@@ -61,7 +67,7 @@ const Header = () => {
 
 	return (
 		<>
-			<FadeIn />
+			<FadeIn bgColor={bgColor} />
 			<div
 				className="header fixed inset-0 border-2 border-black pointer-events-none"
 				style={{ margin: "clamp(12px, 2vw, 38px)" }}
@@ -71,7 +77,7 @@ const Header = () => {
 					onClick={() => scrollToSection("Main")}
 				>
 					<motion.h1
-						whileHover={{ color: "#641020" }}
+						whileHover={{ color: accentColor }}
 						className="cursor-pointer pointer-events-auto w-auto text-center z-40 inline-block text-[1.8rem] md:text-[2.2rem] redaction35"
 					>
 						&nbsp;&nbsp;Dawn DeWaay III&nbsp;
@@ -136,22 +142,34 @@ const Header = () => {
 				<motion.div className="flex absolute bottom-0 right-0 flex-col pointer-events-auto z-40">
 					<div onClick={() => scrollToSection("Biography")}>
 						<motion.div className="cursor-pointer w-12 h-12 p-2 border-t-2 border-l-2 border-black">
-							<SvgSpinner active={activeSection === "Biography"} />
+							<SvgSpinner
+								active={activeSection === "Biography"}
+								accentColor={accentColor}
+							/>
 						</motion.div>
 					</div>
 					<div onClick={() => scrollToSection("Work")}>
 						<motion.div className="cursor-pointer w-12 h-12 p-2 border-t-2 border-l-2 border-black">
-							<SvgStairs active={activeSection === "Work"} />
+							<SvgStairs
+								active={activeSection === "Work"}
+								accentColor={accentColor}
+							/>
 						</motion.div>
 					</div>
 					<div onClick={() => scrollToSection("Education")}>
 						<motion.div className="cursor-pointer w-12 h-12 p-2 border-t-2 border-l-2 border-black">
-							<SvgEllipses active={activeSection === "Education"} />
+							<SvgEllipses
+								active={activeSection === "Education"}
+								accentColor={accentColor}
+							/>
 						</motion.div>
 					</div>
 					<div onClick={() => scrollToSection("Gallery")}>
 						<motion.div className="cursor-pointer w-12 h-12 p-2 border-t-2 border-l-2 border-black">
-							<SvgFlower active={activeSection === "Gallery"} />
+							<SvgFlower
+								active={activeSection === "Gallery"}
+								accentColor={accentColor}
+							/>
 						</motion.div>
 					</div>
 				</motion.div>

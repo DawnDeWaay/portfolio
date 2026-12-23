@@ -1,14 +1,20 @@
 import { motion } from "motion/react";
 
-const SvgSpinner = ({ active = false }: { active?: boolean }) => (
+const SvgSpinner = ({
+	active = false,
+	accentColor,
+}: {
+	active?: boolean;
+	accentColor: string;
+}) => (
 	<motion.svg
 		initial={{ fill: "black" }}
 		animate={{
-			fill: active ? "#641020" : "black",
+			fill: active ? accentColor : "black",
 			scale: active ? 1.05 : 1,
 			rotate: active ? -90 : 0,
 		}}
-		whileHover={{ fill: "#641020", scale: 1.05, rotate: -90 }}
+		whileHover={{ fill: accentColor, scale: 1.05, rotate: -90 }}
 		transition={{ duration: 0.3 }}
 		xmlns="http://www.w3.org/2000/svg"
 		data-name="Layer 2"

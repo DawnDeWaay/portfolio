@@ -10,7 +10,13 @@ const FIXED_Y_OFFSET = 16;
 
 type HeadingMode = "large" | "fixed" | "hidden";
 
-const BigText = ({ text }: { text: string }) => {
+const BigText = ({
+	text,
+	accentColor,
+}: {
+	text: string;
+	accentColor: string;
+}) => {
 	const ref = useRef<HTMLDivElement | null>(null);
 	const [mode, setMode] = useState<HeadingMode>("large");
 	const [fixedPosition, setFixedPosition] = useState({ x: 0, y: 0 });
@@ -83,7 +89,13 @@ const BigText = ({ text }: { text: string }) => {
 					x: isLarge ? 0 : fixedPosition.x,
 				}}
 			>
-				<span className="redaction35 text-[#641020]">&nbsp;~ </span>
+				<motion.span
+					className="redaction35"
+					initial={false}
+					animate={{ color: accentColor }}
+				>
+					&nbsp;~{" "}
+				</motion.span>
 				{text}
 			</motion.h1>
 		</div>

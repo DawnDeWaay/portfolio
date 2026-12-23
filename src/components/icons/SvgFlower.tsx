@@ -1,15 +1,21 @@
 import { motion } from "motion/react";
 
-const SvgFlower = ({ active = false }: { active?: boolean }) => {
+const SvgFlower = ({
+	active = false,
+	accentColor,
+}: {
+	active?: boolean;
+	accentColor: string;
+}) => {
 	return (
 		<motion.svg
 			initial={{ fill: "black" }}
 			animate={{
-				fill: active ? "#641020" : "black",
+				fill: active ? accentColor : "black",
 				rotate: active ? 360 : 0,
 			}}
 			whileHover={{
-				fill: "#641020",
+				fill: accentColor,
 				rotate: 360,
 				transition: {
 					fill: { duration: 0.3 },

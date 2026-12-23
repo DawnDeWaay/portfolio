@@ -9,9 +9,6 @@ import Header from "./components/Header";
 import TechIcon from "./components/TechIcon";
 import ExampleImage from "./components/ExampleImage";
 import MiniText from "./components/MiniText";
-import { IconNorthStar } from "@tabler/icons-react";
-import { IconHeart } from "@tabler/icons-react";
-import { IconClef } from "@tabler/icons-react";
 
 type TextItem = {
 	char: string | null;
@@ -20,6 +17,8 @@ type TextItem = {
 };
 
 export default function App() {
+	const [accentColor, setAccentColor] = useState<string>("#641020");
+	const [bgColor, setBgColor] = useState<string>("#aac7d7");
 	const [displayedText, setDisplayedText] = useState<TextItem[]>([]);
 	const [textWithDelays, setTextWithDelays] = useState<TextItem[]>([]);
 
@@ -111,7 +110,7 @@ export default function App() {
 
 	return (
 		<main id="Main" className="overflow-x-clip overscroll-contain">
-			<Header />
+			<Header bgColor={bgColor} accentColor={accentColor} />
 			<div className="grain" />
 			<div className="grain" />
 			<motion.div
@@ -129,16 +128,16 @@ export default function App() {
 					}}
 					style={{ x: posX, y: posY }}
 				>
-					<IconRosette stroke={1} size="70vh" color="#641020" />
+					<IconRosette stroke={1} size="70vh" color={accentColor} />
 				</motion.div>
 				{/* <motion.div className="absolute top-24 right-40 rotate-16">
-					<IconNorthStar stroke={2} size="16vh" color="#641020" />
+					<IconNorthStar stroke={2} size="16vh" color={accentColor} />
 				</motion.div>
 				<motion.div className="absolute top-60 left-20">
-					<IconHeart stroke={2} size="16vh" color="#641020" />
+					<IconHeart stroke={2} size="16vh" color={accentColor} />
 				</motion.div>
 				<motion.div className="absolute top-16 left-32">
-					<IconClef stroke={2} size="16vh" color="#641020" />
+					<IconClef stroke={2} size="16vh" color={accentColor} />
 				</motion.div> */}
 				<motion.h1
 					className="absolute bottom-0 left-0 text-[15vw] pl-[5%] mb-[5.5rem] md:mb-8 pointer-events-none"
@@ -184,7 +183,7 @@ export default function App() {
 				</motion.h1>
 			</motion.div>
 			<div>
-				<BigText text={"Biography"} />
+				<BigText text={"Biography"} accentColor={accentColor} />
 				<motion.div className="content">
 					<div className="section">
 						<h3 className="w-full mt-4 mb-2">
@@ -273,7 +272,7 @@ export default function App() {
 				</motion.div>
 			</div>
 			<div>
-				<BigText text={"Work"} />
+				<BigText text={"Work"} accentColor={accentColor} />
 				<motion.div className="content">
 					<div className="section">
 						<div className="hidden md:flex w-full flex-row justify-between mb-2">
@@ -402,7 +401,7 @@ export default function App() {
 				</motion.div>
 			</div>
 			<div>
-				<BigText text={"Education"} />
+				<BigText text={"Education"} accentColor={accentColor} />
 				<motion.div className="content">
 					<div className="section">
 						<div className="grid grid-cols-1 md:grid-cols-2 w-full mt-4">

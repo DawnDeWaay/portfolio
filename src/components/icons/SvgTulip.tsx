@@ -1,9 +1,9 @@
 import { motion } from "motion/react";
 
-const SvgTulip = () => (
+const SvgTulip = ({ accentColor }: { accentColor: string }) => (
 	<motion.svg
 		initial={{ fill: "black" }}
-		whileHover={{ fill: "#641020", scale: 1.05, rotateY: 180 }}
+		whileHover={{ fill: accentColor, scale: 1.05, rotateY: 180 }}
 		xmlns="http://www.w3.org/2000/svg"
 		data-name="Layer 2"
 		viewBox="0 0 343.36 343.36"
