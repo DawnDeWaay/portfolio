@@ -266,7 +266,7 @@ const images = Object.keys(thumbModules)
 				?.replace(/\.[^.]+$/, "") ?? "Gallery image",
 	}));
 
-const Gallery = () => {
+const Gallery = ({ accentColor }: { accentColor: string }) => {
 	const [selectedImage, setSelectedImage] = useState<{
 		thumb: Picture;
 		full: string;
@@ -285,7 +285,7 @@ const Gallery = () => {
 
 	return (
 		<div className="w-full z-40">
-			<BigText text={"Gallery"} />
+			<BigText text={"Gallery"} accentColor={accentColor} />
 			<div className="content h-[160vh] relative z-40">
 				<AnimatePresence>
 					{images.map((image, index) => (

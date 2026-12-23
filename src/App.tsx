@@ -16,9 +16,18 @@ type TextItem = {
 	delay: number | null;
 };
 
+export const themes = [
+	{ accentColor: "#641020", bgColor: "#aac7d7" },
+	{ accentColor: "#d93928", bgColor: "#ffefd6" },
+];
+
+const randomTheme = themes[Math.floor(Math.random() * themes.length)];
+
 export default function App() {
-	const [accentColor, setAccentColor] = useState<string>("#641020");
-	const [bgColor, setBgColor] = useState<string>("#aac7d7");
+	const [theme, setTheme] = useState<{ accentColor: string; bgColor: string }>({
+		accentColor: randomTheme.accentColor,
+		bgColor: randomTheme.bgColor,
+	});
 	const [displayedText, setDisplayedText] = useState<TextItem[]>([]);
 	const [textWithDelays, setTextWithDelays] = useState<TextItem[]>([]);
 
@@ -109,8 +118,16 @@ export default function App() {
 	}, [textWithDelays]);
 
 	return (
-		<main id="Main" className="overflow-x-clip overscroll-contain">
-			<Header bgColor={bgColor} accentColor={accentColor} />
+		<main
+			id="Main"
+			className="relative isolate overflow-x-clip overscroll-contain"
+		>
+			<motion.div
+				aria-hidden="true"
+				className="fixed inset-0 -z-10"
+				style={{ backgroundColor: theme.bgColor }}
+			/>
+			<Header bgColor={theme.bgColor} accentColor={theme.accentColor} />
 			<div className="grain" />
 			<div className="grain" />
 			<motion.div
@@ -128,17 +145,8 @@ export default function App() {
 					}}
 					style={{ x: posX, y: posY }}
 				>
-					<IconRosette stroke={1} size="70vh" color={accentColor} />
+					<IconRosette stroke={1} size="70vh" color={theme.accentColor} />
 				</motion.div>
-				{/* <motion.div className="absolute top-24 right-40 rotate-16">
-					<IconNorthStar stroke={2} size="16vh" color={accentColor} />
-				</motion.div>
-				<motion.div className="absolute top-60 left-20">
-					<IconHeart stroke={2} size="16vh" color={accentColor} />
-				</motion.div>
-				<motion.div className="absolute top-16 left-32">
-					<IconClef stroke={2} size="16vh" color={accentColor} />
-				</motion.div> */}
 				<motion.h1
 					className="absolute bottom-0 left-0 text-[15vw] pl-[5%] mb-[5.5rem] md:mb-8 pointer-events-none"
 					animate={{
@@ -183,7 +191,7 @@ export default function App() {
 				</motion.h1>
 			</motion.div>
 			<div>
-				<BigText text={"Biography"} accentColor={accentColor} />
+				<BigText text={"Biography"} accentColor={theme.accentColor} />
 				<motion.div className="content">
 					<div className="section">
 						<h3 className="w-full mt-4 mb-2">
@@ -272,7 +280,7 @@ export default function App() {
 				</motion.div>
 			</div>
 			<div>
-				<BigText text={"Work"} accentColor={accentColor} />
+				<BigText text={"Work"} accentColor={theme.accentColor} />
 				<motion.div className="content">
 					<div className="section">
 						<div className="hidden md:flex w-full flex-row justify-between mb-2">
@@ -401,7 +409,7 @@ export default function App() {
 				</motion.div>
 			</div>
 			<div>
-				<BigText text={"Education"} accentColor={accentColor} />
+				<BigText text={"Education"} accentColor={theme.accentColor} />
 				<motion.div className="content">
 					<div className="section">
 						<div className="grid grid-cols-1 md:grid-cols-2 w-full mt-4">
@@ -420,7 +428,7 @@ export default function App() {
 					</div>
 				</motion.div>
 			</div>
-			<Gallery />
+			<Gallery accentColor={theme.accentColor} />
 			<div className="flex justify-center text-center text-lg font-bold mt-48 mb-12 italic">
 				With Love ♥
 			</div>
