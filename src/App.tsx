@@ -17,7 +17,7 @@ type TextItem = {
 };
 
 export const themes = [
-	{ accentColor: "#641020", bgColor: "#aac7d7" },
+	{ accentColor: "#641020", bgColor: "#A5C3DF" },
 	{ accentColor: "#d93928", bgColor: "#ffefd6" },
 ];
 
