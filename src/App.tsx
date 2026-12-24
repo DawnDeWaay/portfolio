@@ -17,10 +17,12 @@ type TextItem = {
 };
 
 export const themes = [
-	{ accentColor: "#641020", bgColor: "#A5C3DF" },
-	{ accentColor: "#d93928", bgColor: "#ffefd6" },
-	{ accentColor: "#796C98", bgColor: "#f0ecf5" },
-	{ accentColor: "#ff4d4d", bgColor: "#FDFDFD" },
+	{ accentColor: "#641020", bgColor: "#A5C3DF" }, // Dark Red/Light Blue
+	{ accentColor: "#d93928", bgColor: "#ffefd6" }, // Red/Light Beige
+	{ accentColor: "#796C98", bgColor: "#f0ecf5" }, // Lavender/Light Gray
+	{ accentColor: "#ff4d4d", bgColor: "#FDFDFD" }, // Red/White
+	{ accentColor: "#02343F", bgColor: "#F0EDCC" }, // Deep Teal/Light Olive
+	{ accentColor: "#8AAAE5", bgColor: "#FEFEFE" }, // Porcelain/Periwinkle
 ];
 
 const randomTheme = themes[Math.floor(Math.random() * themes.length)];
