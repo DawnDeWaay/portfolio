@@ -20,6 +20,7 @@ export const themes = [
 	{ accentColor: "#641020", bgColor: "#A5C3DF" },
 	{ accentColor: "#d93928", bgColor: "#ffefd6" },
 	{ accentColor: "#796C98", bgColor: "#f0ecf5" },
+	{ accentColor: "#ff4d4d", bgColor: "#FDFDFD" },
 ];
 
 const randomTheme = themes[Math.floor(Math.random() * themes.length)];
